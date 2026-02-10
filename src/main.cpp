@@ -1,12 +1,12 @@
-#include <globals.h>
+#include "shared/utils/globals.h"
 
 #include <HTTPClient.h>
 #include <WiFi.h>
 // #include <M5-HTTPUpdate.h>
 #if defined(HEADLESS)
-#include <VectorDisplay.h>
+#include "shared/display/VectorDisplay.h"
 #else
-#include <tft.h>
+#include "shared/display/tft.h"
 #endif
 #include "esp_ota_ops.h"
 #include "nvs_flash.h"
@@ -17,7 +17,7 @@
 #include <SD.h>
 #include <SPIFFS.h>
 
-#include "powerSave.h"
+#include "features/power/powerSave.h"
 #include <functional>
 #include <iostream>
 #include <string>
@@ -116,14 +116,14 @@ std::vector<Option> options;
 const int bufSize = 1024;
 uint8_t buff[1024] = {0};
 
-#include "display.h"
-#include "massStorage.h"
-#include "mykeyboard.h"
-#include "onlineLauncher.h"
-#include "partitioner.h"
-#include "sd_functions.h"
-#include "settings.h"
-#include "webInterface.h"
+#include "shared/display/display.h"
+#include "features/storage/massStorage.h"
+#include "shared/input/keyboard.h"
+#include "features/ota/onlineLauncher.h"
+#include "features/partitions/partitioner.h"
+#include "features/storage/sd_functions.h"
+#include "features/settings/settings.h"
+#include "features/webui/webInterface.h"
 
 /*********************************************************************
 **  Function: get_partition_sizes
