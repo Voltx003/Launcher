@@ -1,6 +1,6 @@
-#include "powerSave.h"
+#include "../../src/features/power/powerSave.h"
 #include <Wire.h>
-#include <interface.h>
+#include "../../src/shared/utils/interface.h"
 
 #ifndef TFT_BRIGHT_CHANNEL
 #define TFT_BRIGHT_CHANNEL 0
